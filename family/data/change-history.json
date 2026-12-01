@@ -1,89 +1,5 @@
 [
   {
-    "performanceId": "kopis-PF303778",
-    "title": "온: 콘서트, 온명 오리지널 시리즈의 첫 번째 이야기: 새路, 춘향",
-    "detectedAt": "2026-11-21T12:07:17+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF303760",
-    "title": "오름새, 부정화 (不淨化) : 춤의 노래",
-    "detectedAt": "2026-11-21T12:07:17+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF303736",
-    "title": "박지현 오보에 독주회",
-    "detectedAt": "2026-11-21T12:07:17+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF303513",
-    "title": "이태리 만토바 체임버 오케스트라 with 테너 임형주 [서울]",
-    "detectedAt": "2026-11-21T12:07:17+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF303473",
-    "title": "심수봉 전국투어 콘서트: 심수봉 [서울]",
-    "detectedAt": "2026-11-21T12:07:17+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF303322",
-    "title": "EVNNE FAN-CONCERT: ONE TAKE [서울]",
-    "detectedAt": "2026-11-21T12:07:17+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF303237",
-    "title": "피아니스트 황예진의 환상속으로",
-    "detectedAt": "2026-11-21T12:07:17+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
     "performanceId": "kopis-PF303015",
     "title": "제7회 이화라스텔라앙상블 정기연주회",
     "detectedAt": "2026-11-21T12:07:17+09:00",
@@ -12006,6 +11922,105 @@
         "field": "sourceStatus",
         "before": "공연중",
         "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306470",
+    "title": "제12회 파이데이아합창단 정기연주회: 숲",
+    "detectedAt": "2026-12-01T19:43:11+09:00",
+    "changes": [
+      {
+        "field": "title",
+        "before": "제12회 파이데이아합창단 정기연주회",
+        "after": "제12회 파이데이아합창단 정기연주회: 숲"
+      },
+      {
+        "field": "age",
+        "before": "만 4세 이상",
+        "after": "5세 이상"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF305977",
+    "title": "피아니스트 최진아 리사이틀",
+    "detectedAt": "2026-12-01T19:43:11+09:00",
+    "changes": [
+      {
+        "field": "age",
+        "before": "만 7세 이상",
+        "after": "8세 이상"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF236674",
+    "title": "썸데이 [대학로]",
+    "detectedAt": "2026-12-01T19:43:11+09:00",
+    "changes": [
+      {
+        "field": "endDate",
+        "before": "2026-11-30",
+        "after": "2027-01-31"
+      },
+      {
+        "field": "sourceStatus",
+        "before": "공연완료",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF151901",
+    "title": "요리하는 마술사 [대학로]",
+    "detectedAt": "2026-12-01T19:43:11+09:00",
+    "changes": [
+      {
+        "field": "endDate",
+        "before": "2026-11-29",
+        "after": "2026-12-27"
+      },
+      {
+        "field": "sourceStatus",
+        "before": "공연완료",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF305415",
+    "title": "흥부 놀부 [김포]",
+    "detectedAt": "2026-12-01T19:43:11+09:00",
+    "changes": [
+      {
+        "field": "poster",
+        "before": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305415_261104_113223.jpg",
+        "after": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305415_261201_140642.jpg"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF302511",
+    "title": "조항조 전국투어 콘서트: 생각 [고양]",
+    "detectedAt": "2026-12-01T19:43:11+09:00",
+    "changes": [
+      {
+        "field": "age",
+        "before": "만 6세 이상",
+        "after": "7세 이상"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF302152",
+    "title": "앤 [오산]",
+    "detectedAt": "2026-12-01T19:43:11+09:00",
+    "changes": [
+      {
+        "field": "title",
+        "before": "라이브음악극, 앤 [오산]",
+        "after": "앤 [오산]"
       }
     ]
   }
