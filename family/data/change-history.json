@@ -1,29 +1,5 @@
 [
   {
-    "performanceId": "kopis-PF299373",
-    "title": "호두까기 인형 [서울 구로]",
-    "detectedAt": "2026-11-22T11:06:06+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF298970",
-    "title": "예술의전당 토요콘서트, 프리뷰 베토벤 (11월)",
-    "detectedAt": "2026-11-22T11:06:06+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
     "performanceId": "kopis-PF297759",
     "title": "SJF at the Theater, Diana Krall",
     "detectedAt": "2026-11-22T11:06:06+09:00",
@@ -12035,6 +12011,35 @@
       {
         "field": "sourceStatus",
         "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307120",
+    "title": "우리 아이와 함께하는 첫 크리스마스 콘서트: 산타가 부탁한 음악회 (13시)",
+    "detectedAt": "2026-12-04T20:00:32+09:00",
+    "changes": [
+      {
+        "field": "title",
+        "before": "우리 아이와 함께하는 첫 크리스마스 콘서트: 산타가 부탁한 음악회 (12.12)",
+        "after": "우리 아이와 함께하는 첫 크리스마스 콘서트: 산타가 부탁한 음악회 (13시)"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF235879",
+    "title": "피노키오야 노올자~! [대학로]",
+    "detectedAt": "2026-12-04T20:00:32+09:00",
+    "changes": [
+      {
+        "field": "endDate",
+        "before": "2026-11-29",
+        "after": "2027-01-31"
+      },
+      {
+        "field": "sourceStatus",
+        "before": "공연완료",
         "after": "공연중"
       }
     ]
