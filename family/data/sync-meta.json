@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-05T22:12:25+09:00",
+  "updatedAt": "2026-12-06T12:09:44+09:00",
   "status": "ok",
   "source": "KOPIS official API",
-  "performanceCount": 1938,
-  "venueCount": 482,
-  "changedCount": 0,
-  "failedCount": 0,
-  "ageSkippedCount": 460,
+  "performanceCount": 1832,
+  "venueCount": 467,
+  "changedCount": 146,
+  "failedCount": 1,
+  "ageSkippedCount": 442,
   "maxAudienceAge": 8,
   "excludeUnknownAge": true,
-  "successRatio": 1.0,
+  "successRatio": 0.9996,
   "range": {
     "daysBack": 14,
     "daysForward": 30
