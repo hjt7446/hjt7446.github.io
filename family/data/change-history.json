@@ -1,53 +1,5 @@
 [
   {
-    "performanceId": "kopis-PF304569",
-    "title": "이츠 (IT’S) 단독공연: 영원 (01) / YOUNGONE (01)",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF304564",
-    "title": "리틀엔젤스예술단 정기공연: HARMONY (하모니)",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF304489",
-    "title": "박소영 플루트 독주회",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF304486",
-    "title": "양천문화재단 하반기 기획공연, 최백호 단독 콘서트: 낭만의 시간",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
     "performanceId": "kopis-PF304378",
     "title": "모브닝 10주년 콘서트: 10번의 사계",
     "detectedAt": "2026-11-28T12:50:33+09:00",
@@ -12046,6 +11998,59 @@
         "field": "sourceStatus",
         "before": "공연중",
         "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF300598",
+    "title": "수레바퀴 아래서 [대학로]",
+    "detectedAt": "2026-12-08T16:34:27+09:00",
+    "changes": [
+      {
+        "field": "age",
+        "before": "만 7세 이상",
+        "after": "8세 이상"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF233263",
+    "title": "인사이드 미",
+    "detectedAt": "2026-12-08T16:34:27+09:00",
+    "changes": [
+      {
+        "field": "endDate",
+        "before": "2026-11-29",
+        "after": "2026-12-31"
+      },
+      {
+        "field": "sourceStatus",
+        "before": "공연완료",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF304722",
+    "title": "백지영 전국투어 콘서트: 백일몽 [서울]",
+    "detectedAt": "2026-12-08T16:34:27+09:00",
+    "changes": [
+      {
+        "field": "age",
+        "before": "만 7세 이상",
+        "after": "8세 이상"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF308259",
+    "title": "매직컬 스크루지 크리스마스 캐롤 [안산]",
+    "detectedAt": "2026-12-08T16:34:27+09:00",
+    "changes": [
+      {
+        "field": "title",
+        "before": "매직컬 스크루지의 크리스마스 캐롤 [안산]",
+        "after": "매직컬 스크루지 크리스마스 캐롤 [안산]"
       }
     ]
   }
