@@ -1,53 +1,5 @@
 [
   {
-    "performanceId": "kopis-PF306402",
-    "title": "처용-心-: The Sage [가평] (11.27)",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305938",
-    "title": "파주국악대제전",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305741",
-    "title": "소원을 이뤄주는 마술사의 일기장 [화성]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305137",
-    "title": "김종국 콘서트: EDITION 국룰 [성남]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
     "performanceId": "kopis-PF305030",
     "title": "더퍼포머 X 아트매직콘서트, 이명준의 상상조각 [화성]",
     "detectedAt": "2026-11-28T12:50:33+09:00",
@@ -12051,6 +12003,59 @@
         "field": "sourceStatus",
         "before": "공연예정",
         "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF308319",
+    "title": "김도연, WELLSPRING 원천",
+    "detectedAt": "2026-12-09T15:38:09+09:00",
+    "changes": [
+      {
+        "field": "cast",
+        "before": "김도연",
+        "after": "김도연, 이형진, 김영후, 석다연, 이일영"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306433",
+    "title": "크리스마스 캐롤 [서울 용산]",
+    "detectedAt": "2026-12-09T15:38:09+09:00",
+    "changes": [
+      {
+        "field": "age",
+        "before": "만 6세 이상",
+        "after": "7세 이상"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF269325",
+    "title": "코쿤쇼: KOKOON SHOW",
+    "detectedAt": "2026-12-09T15:38:09+09:00",
+    "changes": [
+      {
+        "field": "endDate",
+        "before": "2026-11-29",
+        "after": "2026-12-12"
+      },
+      {
+        "field": "sourceStatus",
+        "before": "공연완료",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF175093",
+    "title": "뷰티풀라이프",
+    "detectedAt": "2026-12-09T15:38:09+09:00",
+    "changes": [
+      {
+        "field": "endDate",
+        "before": "2026-12-31",
+        "after": "2027-01-31"
       }
     ]
   }
