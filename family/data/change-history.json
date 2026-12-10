@@ -1,845 +1,5 @@
 [
   {
-    "performanceId": "kopis-PF305030",
-    "title": "더퍼포머 X 아트매직콘서트, 이명준의 상상조각 [화성]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF304662",
-    "title": "임윤찬 피아노 리사이틀 [시흥]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF304605",
-    "title": "이금희와 함께하는 오후 2시 다정한 클래식: 미리메리크리스마스 (11월) [포천]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF304581",
-    "title": "이무진 전국투어 콘서트, 겨울 인사: From Winter [고양]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF304119",
-    "title": "에보니홀 기획연주 시리즈 We Play Together, November Notes [수원]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF304040",
-    "title": "우리동네 문화나들이, 유터피윈즈의 샌드아트 음악동화: 피터와 늑대 [남양주]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF303968",
-    "title": "클랩 그림책 콘서트 X BAC [부천]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF303961",
-    "title": "제17회 벨라필콘서트콰이어 정기연주회 [고양]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF303888",
-    "title": "코밈 [수원]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF303538",
-    "title": "아기돼지 삼형제 [부천]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF303048",
-    "title": "경기도무용단 기획공연, 태평의 춤 [수원]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF302275",
-    "title": "어린이 캣프렌즈 [고양]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF302152",
-    "title": "라이브음악극, 앤 [오산]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF302134",
-    "title": "빅3 시즌2, 행복한 만남: 강진, 김용임, 진성 [이천]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF301968",
-    "title": "첼룸 체임버 오케스트라 & 콰이어 송년 음악회: 황제의 환희 [성남]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF301447",
-    "title": "메탈카드봇W [고양]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF301376",
-    "title": "11월의 크리스마스 콘서트: 로열 콘세르트헤바우 오케스트라 브라스 앙상블 [의정부]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF300788",
-    "title": "플로리안노악 피아노 리사이틀 [안산]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF300685",
-    "title": "로보카폴리: 브룸스타운의 에너지를 지켜라! [고양]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF299697",
-    "title": "호두까기인형 [부천]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF299002",
-    "title": "타키포오, 몬스터 전쟁의 서막: 더 좀비 [과천]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF298082",
-    "title": "집사TV 시즌2, Part.2: 대저택 끝 없는 문 [용인]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF296900",
-    "title": "화성시 오케스트라 정기연주회, 마스터피스 시리즈 Ⅳ: 동화의 세계",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF296602",
-    "title": "박인선과 장군님들 [수원]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF295444",
-    "title": "장화신은 고양이 [수원]",
-    "detectedAt": "2026-11-28T12:50:33+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF307587",
-    "title": "토요 클래식의 밤, 해설이 있는 클래식, 우리 아리랑, 현관문클래식",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF307480",
-    "title": "평양교방정재: 부벽루연회도의 춤",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF307442",
-    "title": "제37회 이건음악회: 아비 아비탈 초청 연주회",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF307239",
-    "title": "쌀롱드무지끄, 슈만을 위하여: 로베르트 그리고 클라라",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF307135",
-    "title": "음악공방 피오레움, 윤피아노 클래스 초청: 이지호",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF307124",
-    "title": "The Old House",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF307002",
-    "title": "제18회 대양심포니오케스트라 정기연주회",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306655",
-    "title": "LATENCY SPECIAL LIVE: THE NEW CHAPTER",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306639",
-    "title": "박민수 첫 번째 단독 콘서트: 민수왔쇼 WHAT SHOW",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306570",
-    "title": "각성자 [대학로]",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306550",
-    "title": "도라도 첫 단독 콘서트: DORADO: CRESCENDO",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306522",
-    "title": "양수연 가야금 독주회: 기록: 가즌회상",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306512",
-    "title": "프란츠리스트체임버오케스트라 내한공연",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306484",
-    "title": "서커스 인생 [서울 송파]",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306464",
-    "title": "김영은 첼로 독주회",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306362",
-    "title": "Meet the Artist #01, 카운터테너 이동규: Embraceable You",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306336",
-    "title": "숲세권 라이브, 오르내림 & 률 단독 공연: 해바라기",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306300",
-    "title": "빈재훈 귀국 타악기 독주회",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306159",
-    "title": "제3회 더 사운드 스테이지 앙상블 정기연주회: The Classic",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306089",
-    "title": "피아니스트 이관욱의 발라드",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306085",
-    "title": "김지선 베토벤 바이올린 소나타 전곡 시리즈 Ⅳ. To B: to Beethoven, to beyound",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306076",
-    "title": "윤은화 창작 콘서트: 구라철사금: 타 (打)",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306071",
-    "title": "예람 정규 3집 발매 기념 공연: 흐르는 물결 하나",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306044",
-    "title": "강나현 판소리 콘서트: sicksick",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306037",
-    "title": "조기숙의 고고하지 않은 발레",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306016",
-    "title": "시소단 첫 단독공연: 단 하나뿐인 짝",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305942",
-    "title": "춤의 동행",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305925",
-    "title": "가오가이 첫번째 단독 콘서트: 노모",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305912",
-    "title": "mono sapa (모노사파) presents, 反骨 (반골)",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305861",
-    "title": "왼손 피아니스트 이훈 리사이틀: 한 손의 시간",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305750",
-    "title": "곁에두는음악 Series 33. 재즈국악듀오 소리아: 선율로 깨어난 설화",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305694",
-    "title": "두리춤터 크리에이터 프로젝트: 송유빈, RE: SMILE",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305605",
-    "title": "정혜경 피아노 독주회: 바로크의 유산 Ⅱ",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305588",
-    "title": "Orchid 첫 단독공연: Brand New Day",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305580",
-    "title": "숲세권 라이브, 보이드 단독 공연: Evergreen",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305443",
-    "title": "제19회 서울나눔클라리넷앙상블 정기연주회",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305431",
-    "title": "이도희 귀국 첼로 독주회",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305297",
-    "title": "CUSE HACKER 2ND RELEASE EVENT",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305209",
-    "title": "CSO (Coupang Symphony Orchestra) 창단 연주회",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305193",
-    "title": "W3WAY (위웨이) 콘서트, PATHFINDER: OUR WAY",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305166",
-    "title": "Ob/scene Festival (옵/신) , 산맥: 산맥",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305103",
-    "title": "누구나 꿈나무오케스트라 정기연주회",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305059",
-    "title": "Ob/scene Festival (옵/신) , 아르민 호크미: 스케일",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305048",
-    "title": "MIGHT GET LOUD VOL.3",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF304990",
-    "title": "한밤의 공연 산책 Ⅳ, 서커스클래식+포스트맨 (11.28)",
-    "detectedAt": "2026-11-29T11:59:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
     "performanceId": "kopis-PF304983",
     "title": "두리춤터 크리에이터 프로젝트, 손지오: 메챠 카멜레온",
     "detectedAt": "2026-11-29T11:59:02+09:00",
@@ -12056,6 +11216,846 @@
         "field": "endDate",
         "before": "2026-12-31",
         "after": "2027-01-31"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF308457",
+    "title": "제3회 서울위드콰이어 정기연주회",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF308379",
+    "title": "대한민국 해군군악대 창설 80주년 기념 연주회",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF308295",
+    "title": "구체 그리고 투영",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF308293",
+    "title": "제7회 미라클보이스앙상블 정기연주회",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF308240",
+    "title": "서울 청년 음악 페스티벌",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF308204",
+    "title": "그루브재즈데이, December in Jazz: 그루버김 & 재즈업밴드",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF308148",
+    "title": "idol wave vol.31",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF308134",
+    "title": "테너 김동현 독창회",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF308059",
+    "title": "R & J씨어터 낭독극 페스티벌, 여음싸롱",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307919",
+    "title": "컨템포러리 사물: 소리의 확장",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307887",
+    "title": "제1025회 목요예술무대, 아홉 번째 파장: 이아름솔 & 김환희",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307795",
+    "title": "제7회 비바챔버앙상블 정기연주회",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307790",
+    "title": "대리인",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307784",
+    "title": "원 스트링 앙상블 프리뷰 콘서트",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307719",
+    "title": "김승철 독주회: 傳承, 繼承",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307477",
+    "title": "성연영 열 번째 해금 독주회: 연영演英; 꽃을 피우다",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307459",
+    "title": "김세경 x 이예진: 피리의 오늘",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307367",
+    "title": "MiX: ON VOL.3",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307312",
+    "title": "서리풀 송년음악회: Eve of New Beginnings",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307234",
+    "title": "황금세계",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307185",
+    "title": "유다윤 & 유성호 듀오 콘서트",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307164",
+    "title": "이민하 피리 독주회",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307145",
+    "title": "먼데이프로젝트 시즌9, THE SMIR AWARDS: 더 스미어 연말감사제",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307086",
+    "title": "먼데이프로젝트 IN 라이브클럽, 플래그 단독 콘서트",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307067",
+    "title": "제2회 가고파 음악회",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307057",
+    "title": "78LIVE, Mombrimz",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307035",
+    "title": "푸르지오 아트홀 수요초대석 50. 권수미 & 유지수 피아노 듀오, 음악이 주는 선물 ⅩⅩⅠ: 스물한 번째 이야기",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307028",
+    "title": "장문영 바이올린 독주회: 모차르트 소나타 전곡 시리즈 Ⅰ",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307015",
+    "title": "서울시무용단, 안무가 랩: 늪 & 스노우 볼링",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306967",
+    "title": "먼데이프로젝트 시즌9, n@di 단독 콘서트: Dear My S@nta",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306786",
+    "title": "프랑스 예술가곡 시리즈 1. Une Soiree chez Berlioz, Le spectre de la rose: 장미의 정령",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306749",
+    "title": "컬러풀 스테이지 #25: 오륜구동, 플릿, 렘피스트",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306470",
+    "title": "제12회 파이데이아합창단 정기연주회: 숲",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306449",
+    "title": "Heritage Series; The Masters, 피아니스트 김대진",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306404",
+    "title": "전혜원 피아노 독주회",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306247",
+    "title": "AZITO PLAY, 안경",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306210",
+    "title": "제45회 대한민국 작곡상 연주회",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306151",
+    "title": "이석중 바이올린 독주회",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306094",
+    "title": "저수지의 인어",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306084",
+    "title": "바이올리니스트 이선정의 살롱 음악회: 겨울 이야기",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306074",
+    "title": "오드리: 세 대의 가야금, 하나의 장면",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306073",
+    "title": "대한민국무용대상",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF305995",
+    "title": "필그림스 뮤직 크리스마스 콘서트",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF305188",
+    "title": "김민정 귀국 피아노 독주회",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF305067",
+    "title": "이윤희 & 김소희 피아노 듀오 리사이틀 Ⅳ. A Journey Through the Russi: Russian Kaleidoscope",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF304817",
+    "title": "바이올리니스트 유시연의 테마콘서트 ⅩⅧ. LOVE",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF303997",
+    "title": "라이너호넥 & 윤홍천 듀오 리사이틀 [서울]",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF303975",
+    "title": "커슨 리옹 바이올린 리사이틀",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF300061",
+    "title": "한화생명과 함께하는 예술의전당 11시 콘서트 (12월)",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF299275",
+    "title": "방과후 공연놀이터",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF299067",
+    "title": "[패키지] 방과후 공연놀이터",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF297780",
+    "title": "금호 위너스, 김현서 Violin",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF282160",
+    "title": "서울시국악관현악단, 송년 음악회",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307298",
+    "title": "로제타 홀: 빛의 일기 [인천]",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306104",
+    "title": "제199회 인천시립합창단 정기연주회",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF304346",
+    "title": "얼리 윈터페스티벌, 진조크루 다이나믹 쇼: The Beginning [인천]",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF303639",
+    "title": "제24회 이웃사랑 열린음악회 [인천]",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF303476",
+    "title": "서천꽃밭 이야기 [인천]",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF308556",
+    "title": "천하제일 광개토 군악연주회 [고양]",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307215",
+    "title": "몸의 리허설, 리서치 프로젝트: 生生不息 Ⅱ 겹 [고양]",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306971",
+    "title": "제37회 의정부시립합창단 정기연주회: 겨울의 노래, 희망의 하모니",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306852",
+    "title": "우리동네 문화나들이, 해설과 함께하는 호두까기 인형: NUTCRACKER FANTASY [남양주]",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306772",
+    "title": "성남시립국악단 송년음악회, 기획연주회 조선팝 에볼루션 3",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306682",
+    "title": "문화살롱 4회차, 팬텀부터 렌트까지: 올 댓 뮤지컬 [파주]",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306665",
+    "title": "블랙 스노우 [용인]",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306227",
+    "title": "제86회 고양시립합창단 정기연주회",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF303330",
+    "title": "BAC 브런치: 피아니스트 박상욱과 함께하는 브런치콘서트 Ⅵ",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF303037",
+    "title": "코원 필하모닉 오케스트라 정기 연주회: 브루크너 4번 [성남]",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF302979",
+    "title": "안성맞춤아트홀 문화가 있는 날: 아트-데이, 코리안심포니오케스트라: 스피릿 오브 베토벤 (영상화)",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연중",
+        "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF293745",
+    "title": "경기필 마스터피스 시리즈 Ⅵ. 무소륵스키 전람회의 그림 [수원]",
+    "detectedAt": "2026-12-10T09:48:01+09:00",
+    "changes": [
+      {
+        "field": "sourceStatus",
+        "before": "공연예정",
+        "after": "공연중"
       }
     ]
   }
