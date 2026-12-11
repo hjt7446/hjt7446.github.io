@@ -1,53 +1,5 @@
 [
   {
-    "performanceId": "kopis-PF306446",
-    "title": "아직",
-    "detectedAt": "2026-11-30T12:20:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306336",
-    "title": "숲세권 라이브, 오르내림 & 률 단독 공연: 해바라기",
-    "detectedAt": "2026-11-30T12:20:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306159",
-    "title": "제3회 더 사운드 스테이지 앙상블 정기연주회: The Classic",
-    "detectedAt": "2026-11-30T12:20:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306089",
-    "title": "피아니스트 이관욱의 발라드",
-    "detectedAt": "2026-11-30T12:20:02+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
     "performanceId": "kopis-PF306076",
     "title": "윤은화 창작 콘서트: 구라철사금: 타 (打)",
     "detectedAt": "2026-11-30T12:20:02+09:00",
@@ -12056,6 +12008,64 @@
         "field": "sourceStatus",
         "before": "공연중",
         "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306722",
+    "title": "선교사들 [대학로]",
+    "detectedAt": "2026-12-11T20:31:02+09:00",
+    "changes": [
+      {
+        "field": "cast",
+        "before": "이인철, 송하루, 김다니엘, 조예나",
+        "after": "지근우, 송유진, 김다니엘, 임하연, 강은경"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF300672",
+    "title": "공부의 신",
+    "detectedAt": "2026-12-11T20:31:02+09:00",
+    "changes": [
+      {
+        "field": "endDate",
+        "before": "2026-12-20",
+        "after": "2026-12-31"
+      },
+      {
+        "field": "cast",
+        "before": "",
+        "after": "김남호, 호천, 류한선, 김윤미, 이승은, 조소현, 정재석 등"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF295172",
+    "title": "늦은 봄날",
+    "detectedAt": "2026-12-11T20:31:02+09:00",
+    "changes": [
+      {
+        "field": "endDate",
+        "before": "2026-11-29",
+        "after": "2027-01-03"
+      },
+      {
+        "field": "sourceStatus",
+        "before": "공연완료",
+        "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF304917",
+    "title": "정동하 X 알리 SONG: THE BATTLE OF LEGENDS [고양]",
+    "detectedAt": "2026-12-11T20:31:02+09:00",
+    "changes": [
+      {
+        "field": "age",
+        "before": "만 7세 이상",
+        "after": "8세 이상"
       }
     ]
   }
