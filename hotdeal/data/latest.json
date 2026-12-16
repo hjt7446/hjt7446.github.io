@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-16T01:58:21+09:00",
-  "sourceStatus": "오류 · 모든 수집 경로 실패; HTTP=hotdeal.zip HTTP 403; browser=브라우저 렌더링 후에도 핫딜 링크를 찾지 못했습니다; search=검색엔진 fallback에서도 hotdeal.zip 상세 링크를 찾지 못했습니다",
+  "updatedAt": "2026-12-16T16:51:36+09:00",
+  "sourceStatus": "정상 · 6개 글 확인 · 신규 조건일치 1건",
   "matches": [
+    {
+      "id": "904c",
+      "title": "던킨 네스프레소 호환 캡슐커피 100개 골라담기 - 핫딜모음",
+      "url": "https://hotdeal.zip/%EB%8D%98%ED%82%A8-%EB%84%A4%EC%8A%A4%ED%94%84%EB%A0%88%EC%86%8C-%ED%98%B8%ED%99%98-%EC%BA%A1%EC%8A%90%EC%BB%A4%ED%94%BC-100%EA%B0%9C-%EA%B3%A8%EB%9D%BC%EB%8B%B4%EA%B8%B0-904c",
+      "price": 28950,
+      "category": "",
+      "store": "롯데온",
+      "community": "",
+      "ruleId": "wet_tissue",
+      "ruleName": "캡슐",
+      "detectedAt": "2026-12-16T16:51:36+09:00"
+    },
     {
       "id": "5q64",
       "title": "스타벅스 캡슐커피 by 네스프레소 9BOX (90P) - 핫딜모음",
