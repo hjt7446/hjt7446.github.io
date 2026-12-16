@@ -1,41 +1,5 @@
 [
   {
-    "performanceId": "kopis-PF305416",
-    "title": "펀치 소극장 단독 콘서트: 펀치의 아지트",
-    "detectedAt": "2026-12-06T12:09:44+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305260",
-    "title": "DAILY: DIRECTION 1st FAN: CON: SUN: DAY CLUB: ORIENTATION",
-    "detectedAt": "2026-12-06T12:09:44+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF305247",
-    "title": "제4회 다락방예술제, 당신의 고백",
-    "detectedAt": "2026-12-06T12:09:44+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
     "performanceId": "kopis-PF305206",
     "title": "윤염광 바이올린 독주회",
     "detectedAt": "2026-12-06T12:09:44+09:00",
@@ -12041,6 +12005,42 @@
         "field": "sourceStatus",
         "before": "공연예정",
         "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF308319",
+    "title": "김도연, WELLSPRING 원천",
+    "detectedAt": "2026-12-16T18:47:07+09:00",
+    "changes": [
+      {
+        "field": "poster",
+        "before": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308319_261207_132111.gif",
+        "after": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308319_261216_085512.png"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF295977",
+    "title": "국립극장, 마당놀이: 춘풍처도 온다",
+    "detectedAt": "2026-12-16T18:47:07+09:00",
+    "changes": [
+      {
+        "field": "age",
+        "before": "만 7세 이상",
+        "after": "8세 이상"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF285839",
+    "title": "불편한 편의점1 [대학로]",
+    "detectedAt": "2026-12-16T18:47:07+09:00",
+    "changes": [
+      {
+        "field": "endDate",
+        "before": "2026-12-31",
+        "after": "2027-01-31"
       }
     ]
   }
