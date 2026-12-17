@@ -1,41 +1,5 @@
 [
   {
-    "performanceId": "kopis-PF302597",
-    "title": "친정엄마와 2박3일 [하남]",
-    "detectedAt": "2026-12-06T12:09:44+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF301870",
-    "title": "버블S의 스노우버블쇼 [수원]",
-    "detectedAt": "2026-12-06T12:09:44+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF301831",
-    "title": "더보컬 전국투어 콘서트 [수원]",
-    "detectedAt": "2026-12-06T12:09:44+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
     "performanceId": "kopis-PF301788",
     "title": "산타클로스와 브레멘음악대 [안양]",
     "detectedAt": "2026-12-06T12:09:44+09:00",
@@ -12041,6 +12005,42 @@
         "field": "sourceStatus",
         "before": "공연중",
         "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF305865",
+    "title": "이기찬 데뷔 30주년 콘서트: 우리 서른해 [서울]",
+    "detectedAt": "2026-12-17T19:54:21+09:00",
+    "changes": [
+      {
+        "field": "title",
+        "before": "이기찬 데뷔 30주년 콘서트: 우리 서른해",
+        "after": "이기찬 데뷔 30주년 콘서트: 우리 서른해 [서울]"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF237479",
+    "title": "페인터즈 [경향아트힐]",
+    "detectedAt": "2026-12-17T19:54:21+09:00",
+    "changes": [
+      {
+        "field": "endDate",
+        "before": "2026-12-31",
+        "after": "2027-01-31"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF138268",
+    "title": "시간을 파는 상점",
+    "detectedAt": "2026-12-17T19:54:21+09:00",
+    "changes": [
+      {
+        "field": "age",
+        "before": "만 7세 이상",
+        "after": "8세 이상"
       }
     ]
   }
