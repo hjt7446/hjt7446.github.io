@@ -1,29 +1,5 @@
 [
   {
-    "performanceId": "kopis-PF300888",
-    "title": "김장훈 전국투어 콘서트: 원맨쇼 [서울]",
-    "detectedAt": "2026-12-07T12:19:39+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF300590",
-    "title": "ZAZEN BOYS MATSURI SESSION [서울]",
-    "detectedAt": "2026-12-07T12:19:39+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
     "performanceId": "kopis-PF297746",
     "title": "이승철 40주년 콘서트, THE VOICE: LEE SEUNG CHU [서울]",
     "detectedAt": "2026-12-07T12:19:39+09:00",
@@ -12056,6 +12032,30 @@
         "field": "sourceStatus",
         "before": "공연중",
         "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF293705",
+    "title": "2호선 세입자 [JS아트홀]",
+    "detectedAt": "2026-12-18T19:28:28+09:00",
+    "changes": [
+      {
+        "field": "endDate",
+        "before": "2026-12-31",
+        "after": "2027-01-31"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF234521",
+    "title": "사춘기메들리 [대학로]",
+    "detectedAt": "2026-12-18T19:28:28+09:00",
+    "changes": [
+      {
+        "field": "endDate",
+        "before": "2026-12-31",
+        "after": "2027-01-31"
       }
     ]
   }
