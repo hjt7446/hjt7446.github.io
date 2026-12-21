@@ -1,89 +1,5 @@
 [
   {
-    "performanceId": "kopis-PF307822",
-    "title": "남양주시립예술단 송년음악회",
-    "detectedAt": "2026-12-12T20:48:32+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF307808",
-    "title": "제11회 뷰티풀데이 in 파넬 콘서트, 크리스마스 길몽 with 뷰티풀데이 앙상블 [용인]",
-    "detectedAt": "2026-12-12T20:48:32+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF307627",
-    "title": "의정부시 어린이오케스트라 정기연주회: ARMONIA",
-    "detectedAt": "2026-12-12T20:48:32+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF307542",
-    "title": "내가 만난 유럽, 나의 유럽 일지, 오스트리아편: 크리스마스 인 비엔나: 화려한 밤, 거룩한 밤 [파주]",
-    "detectedAt": "2026-12-12T20:48:32+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF307417",
-    "title": "이름이 많은 개 [화성]",
-    "detectedAt": "2026-12-12T20:48:32+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF307218",
-    "title": "성냥팔이 소녀와 크리스마스 캐롤 [안산 고잔]",
-    "detectedAt": "2026-12-12T20:48:32+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF307153",
-    "title": "제5회 시니어 한국민속춤 제전: 좋고 좋소, 에라 좋구나",
-    "detectedAt": "2026-12-12T20:48:32+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
     "performanceId": "kopis-PF307012",
     "title": "성남시립교향악단 송년음악회 [성남]",
     "detectedAt": "2026-12-12T20:48:32+09:00",
@@ -12026,6 +11942,90 @@
         "field": "sourceStatus",
         "before": "공연중",
         "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307835",
+    "title": "피아니스트 박진경의 음악여행",
+    "detectedAt": "2026-12-21T20:42:03+09:00",
+    "changes": [
+      {
+        "field": "poster",
+        "before": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307835_261130_160853.jpg",
+        "after": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307835_261221_152238.gif"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307212",
+    "title": "코리아 재즈 퓨처스 오케스트라 연말 공연",
+    "detectedAt": "2026-12-21T20:42:03+09:00",
+    "changes": [
+      {
+        "field": "cast",
+        "before": "박상아, 류제훈, 민홍기, 박은성, 신민종, 김범준, 이윤 등",
+        "after": "박상아, 류제훈(유제훈), 민홍기, 박은성, 신민종, 김범준, 이윤 등"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF300974",
+    "title": "두 도시 이야기 [서울]",
+    "detectedAt": "2026-12-21T20:42:03+09:00",
+    "changes": [
+      {
+        "field": "title",
+        "before": "두 도시 이야기",
+        "after": "두 도시 이야기 [서울]"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF285349",
+    "title": "불편한 편의점2",
+    "detectedAt": "2026-12-21T20:42:03+09:00",
+    "changes": [
+      {
+        "field": "poster",
+        "before": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF285349_260219_144146.jpg",
+        "after": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF285349_261221_150345.jpg"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF278194",
+    "title": "남주를 부탁해",
+    "detectedAt": "2026-12-21T20:42:03+09:00",
+    "changes": [
+      {
+        "field": "endDate",
+        "before": "2027-01-10",
+        "after": "2027-02-07"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF260200",
+    "title": "알사탕",
+    "detectedAt": "2026-12-21T20:42:03+09:00",
+    "changes": [
+      {
+        "field": "endDate",
+        "before": "2027-01-03",
+        "after": "2027-03-01"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF308950",
+    "title": "아람누리 신년음악회, 정명훈 & 정경화 KBS교향악단 [고양]",
+    "detectedAt": "2026-12-21T20:42:03+09:00",
+    "changes": [
+      {
+        "field": "poster",
+        "before": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308950_261215_104535.jpg",
+        "after": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308950_261221_112918.gif"
       }
     ]
   }
