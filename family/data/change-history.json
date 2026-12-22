@@ -1,29 +1,5 @@
 [
   {
-    "performanceId": "kopis-PF308041",
-    "title": "HIDDEN TRACKS",
-    "detectedAt": "2026-12-13T18:34:59+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF308025",
-    "title": "SC BRIGHT 크리스마스 비밀 콘서트: 온가족 콘서트 (12.13)",
-    "detectedAt": "2026-12-13T18:34:59+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
     "performanceId": "kopis-PF308019",
     "title": "강동구립 둔촌청소년문화의집 당찬청소년뮤지컬단 창단 공연: 나의 꿈, 우리들의 노래",
     "detectedAt": "2026-12-13T18:34:59+09:00",
@@ -12031,6 +12007,30 @@
         "field": "sourceStatus",
         "before": "공연예정",
         "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF306329",
+    "title": "유성민 바이올린 독주회",
+    "detectedAt": "2026-12-22T20:22:15+09:00",
+    "changes": [
+      {
+        "field": "age",
+        "before": "만 7세 이상",
+        "after": "8세 이상"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF280368",
+    "title": "보물찾기 [대학로]",
+    "detectedAt": "2026-12-22T20:22:15+09:00",
+    "changes": [
+      {
+        "field": "poster",
+        "before": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF280368_251127_134026.gif",
+        "after": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF280368_261222_160818.gif"
       }
     ]
   }
