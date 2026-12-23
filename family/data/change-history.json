@@ -1,17 +1,5 @@
 [
   {
-    "performanceId": "kopis-PF305094",
-    "title": "YOU ME DREAM CONCERT",
-    "detectedAt": "2026-12-13T18:34:59+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
     "performanceId": "kopis-PF305078",
     "title": "Rothy 2nd Concert: This Is My Home",
     "detectedAt": "2026-12-13T18:34:59+09:00",
@@ -12031,6 +12019,18 @@
         "field": "sourceStatus",
         "before": "공연예정",
         "after": "공연중"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF295942",
+    "title": "국립창극단, 송년음악회: 어질더질",
+    "detectedAt": "2026-12-23T20:21:56+09:00",
+    "changes": [
+      {
+        "field": "age",
+        "before": "만 7세 이상",
+        "after": "8세 이상"
       }
     ]
   }
