@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-24T21:59:00+09:00",
-  "sourceStatus": "오류 · 모든 수집 경로 실패; HTTP=hotdeal.zip HTTP 403; browser=브라우저 렌더링 후에도 핫딜 링크를 찾지 못했습니다; search=검색엔진 fallback에서도 hotdeal.zip 상세 링크를 찾지 못했습니다",
+  "updatedAt": "2026-12-25T04:23:29+09:00",
+  "sourceStatus": "정상 · 3개 글 확인 · 신규 조건일치 3건",
   "matches": [
+    {
+      "id": "7e63",
+      "title": "카누 네스프레소 호환 커피캡슐 50개, 초톡딜 5% 쿠폰 - 핫딜모음",
+      "url": "https://hotdeal.zip/%EC%B9%B4%EB%88%84-%EB%84%A4%EC%8A%A4%ED%94%84%EB%A0%88%EC%86%8C-%ED%98%B8%ED%99%98-%EC%BB%A4%ED%94%BC%EC%BA%A1%EC%8A%90-50%EA%B0%9C-%EC%B4%88%ED%86%A1%EB%94%9C-5-%EC%BF%A0%ED%8F%B0-7e63",
+      "price": 20610,
+      "category": "",
+      "store": "",
+      "community": "",
+      "ruleId": "wet_tissue",
+      "ruleName": "캡슐",
+      "detectedAt": "2026-12-25T04:23:29+09:00"
+    },
+    {
+      "id": "5xmx",
+      "title": "네스프레소 호환 스타벅스 캡슐 커피 하우스 블렌드 10캡슐 외 50종 - 핫딜모음",
+      "url": "https://hotdeal.zip/%EB%84%A4%EC%8A%A4%ED%94%84%EB%A0%88%EC%86%8C-%ED%98%B8%ED%99%98-%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4-%EC%BA%A1%EC%8A%90-%EC%BB%A4%ED%94%BC-%ED%95%98%EC%9A%B0%EC%8A%A4-%EB%B8%94%EB%A0%8C%EB%93%9C-10%EC%BA%A1%EC%8A%90-%EC%99%B8-50%EC%A2%85-5xmx",
+      "price": 4950,
+      "category": "",
+      "store": "네이버",
+      "community": "",
+      "ruleId": "wet_tissue",
+      "ruleName": "캡슐",
+      "detectedAt": "2026-12-25T04:23:29+09:00"
+    },
+    {
+      "id": "40ff",
+      "title": "스타벅스 캡슐커피 총 60캡슐 골라담기+사이렌 런치백 증정 34,960원",
+      "url": "https://hotdeal.zip/%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4-%EC%BA%A1%EC%8A%90%EC%BB%A4%ED%94%BC-%EC%B4%9D-60%EC%BA%A1%EC%8A%90-%EA%B3%A8%EB%9D%BC%EB%8B%B4%EA%B8%B0-%EC%82%AC%EC%9D%B4%EB%A0%8C-%EB%9F%B0%EC%B9%98%EB%B0%B1-%EC%A6%9D%EC%A0%95-34-960%EC%9B%90-40ff",
+      "price": 34960,
+      "category": "",
+      "store": "롯데온",
+      "community": "",
+      "ruleId": "wet_tissue",
+      "ruleName": "캡슐",
+      "detectedAt": "2026-12-25T04:23:29+09:00"
+    },
     {
       "id": "1f4a",
       "title": "일리 네스프레소 호환 캡슐 인텐소 룽고 50입 5,000원 - 핫딜모음",
