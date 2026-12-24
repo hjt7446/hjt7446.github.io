@@ -1,17 +1,5 @@
 [
   {
-    "performanceId": "kopis-PF306729",
-    "title": "ONEWE SEASON LIVE, 冬花: ONE moment WE bloom",
-    "detectedAt": "2026-12-14T10:46:42+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
     "performanceId": "kopis-PF306661",
     "title": "찬민 EP 발매기념 단독공연: 呼吸法 호흡법",
     "detectedAt": "2026-12-14T10:46:42+09:00",
@@ -12031,6 +12019,18 @@
         "field": "sourceStatus",
         "before": "공연중",
         "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF292160",
+    "title": "겨울왕국 [서울]",
+    "detectedAt": "2026-12-24T20:21:52+09:00",
+    "changes": [
+      {
+        "field": "age",
+        "before": "만 7세 이상",
+        "after": "8세 이상"
       }
     ]
   }
