@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26T11:13:00+09:00",
+  "updatedAt": "2026-12-26T19:54:48+09:00",
   "status": "ok",
   "source": "KOPIS official API",
   "performanceCount": 1548,
   "venueCount": 451,
-  "changedCount": 162,
+  "changedCount": 0,
   "failedCount": 0,
   "ageSkippedCount": 384,
   "maxAudienceAge": 8,
