@@ -1,77 +1,5 @@
 [
   {
-    "performanceId": "kopis-PF307004",
-    "title": "이아이 (EI) 밴드 쇼케이스: 감정 결산",
-    "detectedAt": "2026-12-20T00:26:51+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306995",
-    "title": "My Boys Concert: Ash Island - BE’O - Gist - JAEHA",
-    "detectedAt": "2026-12-20T00:26:51+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306982",
-    "title": "크리스마스 발레, 호두까기 인형",
-    "detectedAt": "2026-12-20T00:26:51+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306952",
-    "title": "JANG HANEUM FAN-CON: Haneum’s Birthday Dream",
-    "detectedAt": "2026-12-20T00:26:51+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연예정",
-        "after": "공연중"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306938",
-    "title": "호두까기인형의 크리스마스 초대, 피아노4 hadns [서울]",
-    "detectedAt": "2026-12-20T00:26:51+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
-    "performanceId": "kopis-PF306922",
-    "title": "우리 아이와 함께하는 첫 크리스마스 콘서트, 산타가 부탁한 음악회",
-    "detectedAt": "2026-12-20T00:26:51+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
     "performanceId": "kopis-PF306836",
     "title": "심선민 퍼커션 리사이틀",
     "detectedAt": "2026-12-20T00:26:51+09:00",
@@ -12001,6 +11929,78 @@
         "field": "sourceStatus",
         "before": "공연중",
         "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF301771",
+    "title": "그새끼",
+    "detectedAt": "2026-12-28T21:57:27+09:00",
+    "changes": [
+      {
+        "field": "endDate",
+        "before": "2027-01-17",
+        "after": "2027-02-14"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF300672",
+    "title": "공부의 신",
+    "detectedAt": "2026-12-28T21:57:27+09:00",
+    "changes": [
+      {
+        "field": "endDate",
+        "before": "2026-12-31",
+        "after": "2027-01-31"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF286005",
+    "title": "삐삐: 기억을 담는 작은 상자 [대학로]",
+    "detectedAt": "2026-12-28T21:57:27+09:00",
+    "changes": [
+      {
+        "field": "endDate",
+        "before": "2026-12-31",
+        "after": "2027-01-31"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF276681",
+    "title": "아빠와 딸 [대학로]",
+    "detectedAt": "2026-12-28T21:57:27+09:00",
+    "changes": [
+      {
+        "field": "endDate",
+        "before": "2026-12-31",
+        "after": "2027-01-31"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF242666",
+    "title": "페인터즈 [서대문전용관]",
+    "detectedAt": "2026-12-28T21:57:27+09:00",
+    "changes": [
+      {
+        "field": "endDate",
+        "before": "2027-01-31",
+        "after": "2027-03-28"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF307466",
+    "title": "스크루지: 크리스마스 캐롤 [인천]",
+    "detectedAt": "2026-12-28T21:57:27+09:00",
+    "changes": [
+      {
+        "field": "runtime",
+        "before": "",
+        "after": "1시간 20분"
       }
     ]
   }
