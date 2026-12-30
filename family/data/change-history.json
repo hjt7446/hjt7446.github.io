@@ -1,17 +1,5 @@
 [
   {
-    "performanceId": "kopis-PF308367",
-    "title": "이수흔 거문고 독주회: 유영 (遊泳)",
-    "detectedAt": "2026-12-21T00:39:00+09:00",
-    "changes": [
-      {
-        "field": "sourceStatus",
-        "before": "공연중",
-        "after": "공연완료"
-      }
-    ]
-  },
-  {
     "performanceId": "kopis-PF308332",
     "title": "12tone: Sound & Scent",
     "detectedAt": "2026-12-21T00:39:00+09:00",
@@ -12001,6 +11989,18 @@
         "field": "sourceStatus",
         "before": "공연중",
         "after": "공연완료"
+      }
+    ]
+  },
+  {
+    "performanceId": "kopis-PF305847",
+    "title": "엄마와 아들: 아들, 엄마도 처음이야! [대학로]",
+    "detectedAt": "2026-12-30T20:45:38+09:00",
+    "changes": [
+      {
+        "field": "endDate",
+        "before": "2026-12-30",
+        "after": "2027-01-31"
       }
     ]
   }
