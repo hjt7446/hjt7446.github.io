@@ -1,5 +1,325 @@
 [
   {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF309129",
+    "title": "Rolling Quartz x ChRocktikal: ONE LOUD NEW YEAR",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF309051",
+    "title": "AI로봇과 함께하는 사이언스 마술쇼 [서울 노원]",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF308965",
+    "title": "앙상블 버라이어티 신년음악회: 축배의 노래",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF308944",
+    "title": "Starlight Orbit : : 지뢰계",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF308859",
+    "title": "FLIP PLAY VOL.9",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF308769",
+    "title": "토요명품",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF308713",
+    "title": "서은광 콘서트: LIGHTS ON [서울]",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF308241",
+    "title": "롤링 32주년 기념공연, 재규어 중사 첫 단독 콘서트: Bad Boy Ballad",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF307934",
+    "title": "라포엠 단독 콘서트: LA POEM SYMPHONY",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF307629",
+    "title": "마마무 WORLD TOUR: 4WARD FINALE in SEOUL",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF307532",
+    "title": "너드커넥션 단독 공연: THE NERDCONNECTION 2026",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF307150",
+    "title": "지브리 & 디즈니 오케스트라 콘서트 (01.01)",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF306686",
+    "title": "Madmans Esprit ONEMAN LIVE: severance [서울]",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF306063",
+    "title": "월간연주자, 피아니스트 전재현 (1월)",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF305917",
+    "title": "조유리 바이올린 독주회: 베토벤 소나타 전곡 시리즈 Ⅲ",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF305700",
+    "title": "폭풍우 치는 밤에",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF305211",
+    "title": "김사월 연말 단독 공연: 밖은 너무 추워 나는",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF304555",
+    "title": "건전지 엄마 [서울]",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF304073",
+    "title": "엠씨더맥스 이수 콘서트: 겨울나기 [서울]",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF303291",
+    "title": "지브리 & 디즈니 영화음악 FESTA [서울] (01.02)",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF306578",
+    "title": "한로로 5th 단독콘서트: 물음표",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF309703",
+    "title": "과학을 부탁해! [성남]",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF307999",
+    "title": "고양문화재단 디지털 해외공연영상 시리즈, 빈 필하모닉 신년음악회 라이브 [고양] (영상화)",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF307514",
+    "title": "겨울왕국 [성남]",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF307158",
+    "title": "어린이 서커스 쇼 [양주]",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF307091",
+    "title": "남양성모성지 신년음악회: 이루어질 거예요 [화성]",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF306857",
+    "title": "구름빵 [김포]",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF306739",
+    "title": "장화신은 고양이 [여주]",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF306004",
+    "title": "AKMU CONCERT: 소문의 낙원 (Paradise of Rumors) [고양 (앵콜) ]",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF305835",
+    "title": "사과가 쿵! [수원]",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF303588",
+    "title": "신데렐라 [평택 남부]",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
+    "type": "CHANGED",
+    "performanceId": "kopis-PF301001",
+    "title": "광화문 연가 [수원]",
+    "detectedAt": "2027-01-02T11:37:30+09:00",
+    "message": "공연 정보가 변경되었습니다.",
+    "changes": [
+      "sourceStatus"
+    ]
+  },
+  {
     "type": "WATCH_MATCH",
     "performanceId": "kopis-PF305630",
     "title": "넘버블록스 시즌2: 자이언트 랜드를 찾아서 [서울]",
